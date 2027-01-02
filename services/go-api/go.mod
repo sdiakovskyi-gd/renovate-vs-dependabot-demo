@@ -4,8 +4,8 @@ go 1.25.0
 
 require (
 	github.com/dgrijalva/jwt-go v3.2.0+incompatible
-	github.com/gin-gonic/gin v1.12.0
-	gopkg.in/yaml.v2 v2.2.8
+	github.com/gin-gonic/gin v1.13.0
+	gopkg.in/yaml.v2 v2.4.0
 )
 
 require (
